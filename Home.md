@@ -61,7 +61,7 @@ Have any questions? Just get in touch -- email the team at integration-ps@amazon
 |Debug Mode |If Debug mode is enabled all transaction logs will be saved. Logs can be checked here [Your site root folder]/system/storage/logs/ 
 |Host to Host URL |This is used as a Webhook URL. Host to Host URL needs to be set in the APS account for feedback and transaction notifications. 
 |Enable Tokenization| This option is to enable customers to have an option to save their card information on APS system securely. Save My Card button will be shown in Debit/Credit Card and Installments payment options. Customers can also access their saved card information on My Account page of the PrestaShop.  
-|Hide delete token button |Allows users to delete all saved cards in my account section. My Account -> Amazon Payment Services Cards  section. 
+|Hide and display the delete button |Allows users to delete all saved cards in my account section. My Account -> Amazon Payment Services Cards  section. 
 
 # Credit / Debit Card
 |Configuration Type|Configuration Description|
@@ -137,7 +137,7 @@ Have any questions? Just get in touch -- email the team at integration-ps@amazon
 # Cron
 |CRON: Recurring Order|Set this cron for subscription type orders. It will check and deduct the recurring payments. 
 |CRON: Check Order Payment Status| Set this cron to check the payment status of pending orders from APS. 
-|CRON: Check Status Duration |This duration will decide that when above cron (point b) will run then which pending orders will be picked to check payment status. For Eg : if 30 mins is set then orders which are placed 30 mins before will be picked. 
+|CRON: Check Status Duration |Check status endpoint & the duration is period between each request. For Eg : if 30 mins is set then orders which are placed 30 mins before will be picked. 
 
 # Capture, Void & Refund
 ## Capture 
